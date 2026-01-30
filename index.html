@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>CampusSparkLabs | AI-Powered Campus Management Platform</title>
+    <meta name="title" content="CampusSparkLabs | AI-Powered Campus Management Platform">
+    <meta name="description" content="All-in-one platform to manage attendance, academics, administration, and placements in one secure system. Trusted by forward-thinking institutions across India.">
+    <meta name="keywords" content="campus management, attendance system, college ERP, student management, AI analytics, placement automation, academic management, India">
+    <meta name="author" content="CampusSparkLabs">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://campusspark.in/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://campusspark.in/">
+    <meta property="og:title" content="CampusSparkLabs | Powering Smart Campuses with AI">
+    <meta property="og:description" content="All-in-one platform to manage attendance, academics, administration, and placements in one secure system.">
+    <meta property="og:image" content="https://campusspark.in/assets/og-image.jpg">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://campusspark.in/">
+    <meta name="twitter:title" content="CampusSparkLabs | Powering Smart Campuses with AI">
+    <meta name="twitter:description" content="All-in-one platform to manage attendance, academics, administration, and placements.">
+    <meta name="twitter:image" content="https://campusspark.in/assets/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236366f1'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold' font-size='14'>CS</text></svg>">
+    <meta name="theme-color" content="#030712">
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "CampusSparkLabs",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "description": "AI-powered campus management platform for attendance, academics, administration, and placements.",
+        "offers": {
+            "@type": "Offer",
+            "price": "199",
+            "priceCurrency": "INR"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Ambient Background -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="blob blob-1 animate-blob"></div>
+        <div class="blob blob-2 animate-blob animation-delay-2000"></div>
+        <div class="blob blob-3 animate-blob animation-delay-4000"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="CampusSparkLabs - Home">
+                <img src="assets/images/logo.png" alt="CampusSparkLabs" class="logo-img">
+            </a>
+            
+            <div class="nav-links" role="menubar">
+                <a href="#features" class="nav-link" role="menuitem">Features</a>
+                <a href="#how-it-works" class="nav-link" role="menuitem">How It Works</a>
+                <a href="#pricing" class="nav-link" role="menuitem">Pricing</a>
+                <a href="about.html" class="nav-link" role="menuitem">About</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#contact" class="nav-cta-secondary">Talk to Sales</a>
+                <a href="#contact" class="nav-cta">
+                    <span class="nav-cta-text">Request Demo</span>
+                    <div class="nav-cta-icon" aria-hidden="true">
+                        <iconify-icon icon="solar:arrow-right-linear" width="14"></iconify-icon>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+                <iconify-icon id="menu-icon" icon="solar:hamburger-menu-linear" width="24"></iconify-icon>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu" role="menu" aria-hidden="true">
+            <a href="#features" class="mobile-link" role="menuitem">
+                <iconify-icon icon="solar:widget-linear" class="mobile-link-icon text-indigo" aria-hidden="true"></iconify-icon>
+                Features
+            </a>
+            <a href="#how-it-works" class="mobile-link" role="menuitem">
+                <iconify-icon icon="solar:routing-linear" class="mobile-link-icon text-purple" aria-hidden="true"></iconify-icon>
+                How It Works
+            </a>
+            <a href="#pricing" class="mobile-link" role="menuitem">
+                <iconify-icon icon="solar:tag-price-linear" class="mobile-link-icon text-emerald" aria-hidden="true"></iconify-icon>
+                Pricing
+            </a>
+            <a href="about.html" class="mobile-link" role="menuitem">
+                <iconify-icon icon="solar:users-group-rounded-linear" class="mobile-link-icon text-pink" aria-hidden="true"></iconify-icon>
+                About Us
+            </a>
+            <div class="mobile-divider" role="separator"></div>
+            <a href="#contact" class="mobile-cta" role="menuitem">
+                Request Demo
+                <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ======================== -->
+    <!-- 1. HERO SECTION -->
+    <!-- ======================== -->
+    <header id="main-content" class="hero">
+        <div class="hero-container">
+            <!-- Badge -->
+            <div class="animate-fade-in-up">
+                <div class="hero-badge">
+                    <span class="badge-dot" aria-hidden="true">
+                        <span class="badge-dot-ping"></span>
+                        <span class="badge-dot-core"></span>
+                    </span>
+                    🚀 Launching across 50+ campuses in 2026
+                </div>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="hero-title animate-fade-in-up delay-100">
+                CampusSparkLabs – <br>
+                <span class="animate-text-shine">Powering Smart Campuses with AI</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="hero-subtitle animate-fade-in-up delay-200">
+                All-in-one platform to manage <strong>attendance</strong>, <strong>academics</strong>, 
+                <strong>administration</strong>, and <strong>placements</strong> in one secure system.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-cta animate-fade-in-up delay-300">
+                <a href="#contact" class="btn-primary">
+                    <span class="btn-primary-inner">
+                        <iconify-icon icon="solar:play-circle-linear" width="20" aria-hidden="true"></iconify-icon>
+                        Request Demo
+                    </span>
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    <iconify-icon icon="solar:phone-calling-linear" width="20" aria-hidden="true"></iconify-icon>
+                    Talk to Sales
+                </a>
+            </div>
+
+            <!-- Hero Visual - Dashboard Mockup -->
+            <div class="hero-dashboard animate-fade-in-up delay-300" aria-hidden="true">
+                <div class="dashboard-mockup">
+                    <div class="dashboard-header">
+                        <div class="dashboard-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="dashboard-title">CampusSparkLabs Dashboard</span>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="dashboard-sidebar">
+                            <div class="sidebar-item active"><iconify-icon icon="solar:home-2-linear"></iconify-icon></div>
+                            <div class="sidebar-item"><iconify-icon icon="solar:users-group-rounded-linear"></iconify-icon></div>
+                            <div class="sidebar-item"><iconify-icon icon="solar:calendar-linear"></iconify-icon></div>
+                            <div class="sidebar-item"><iconify-icon icon="solar:chart-2-linear"></iconify-icon></div>
+                        </div>
+                        <div class="dashboard-main">
+                            <div class="stat-cards">
+                                <div class="stat-card">
+                                    <div class="stat-icon indigo"><iconify-icon icon="solar:users-group-rounded-bold"></iconify-icon></div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">2,847</span>
+                                        <span class="stat-label">Students</span>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon emerald"><iconify-icon icon="solar:check-circle-bold"></iconify-icon></div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">94.2%</span>
+                                        <span class="stat-label">Attendance</span>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon purple"><iconify-icon icon="solar:diploma-bold"></iconify-icon></div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">156</span>
+                                        <span class="stat-label">Placed</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="chart-placeholder">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="height: 60%"></div>
+                                    <div class="chart-bar" style="height: 80%"></div>
+                                    <div class="chart-bar" style="height: 45%"></div>
+                                    <div class="chart-bar" style="height: 90%"></div>
+                                    <div class="chart-bar" style="height: 70%"></div>
+                                    <div class="chart-bar active" style="height: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================== -->
+    <!-- 2. TRUST / SOCIAL PROOF -->
+    <!-- ======================== -->
+    <section class="trust-section" aria-labelledby="trust-title">
+        <div class="trust-container">
+            <p id="trust-title" class="trust-label">Trusted by forward-thinking institutions across India</p>
+            <div class="trust-logos">
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:buildings-2-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>JNTU Hyderabad</span>
+                </div>
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:buildings-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>VIT University</span>
+                </div>
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:buildings-3-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>CBIT</span>
+                </div>
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:square-academic-cap-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>Osmania University</span>
+                </div>
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:diploma-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>IIIT Hyderabad</span>
+                </div>
+                <div class="trust-logo">
+                    <iconify-icon icon="solar:cup-star-bold-duotone" width="32" aria-hidden="true"></iconify-icon>
+                    <span>SRM University</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 3. PROBLEM SECTION -->
+    <!-- ======================== -->
+    <section class="problem-section" aria-labelledby="problem-title">
+        <div class="problem-container">
+            <div class="problem-content">
+                <span class="section-label">
+                    <iconify-icon icon="solar:danger-triangle-linear" aria-hidden="true"></iconify-icon>
+                    The Challenge
+                </span>
+                <h2 id="problem-title" class="section-title">Campuses Struggle With <span class="gradient">Outdated Systems</span></h2>
+                <p class="section-subtitle">Most institutions still rely on disconnected, manual processes that waste time and resources.</p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">
+                        <iconify-icon icon="solar:clipboard-list-linear" width="28"></iconify-icon>
+                    </div>
+                    <h3>Manual Attendance</h3>
+                    <p>Paper registers, proxy issues, and hours wasted on manual entry every single day.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">
+                        <iconify-icon icon="solar:link-broken-linear" width="28"></iconify-icon>
+                    </div>
+                    <h3>Disconnected Tools</h3>
+                    <p>Different software for fees, exams, library — none of them talk to each other.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">
+                        <iconify-icon icon="solar:chart-square-linear" width="28"></iconify-icon>
+                    </div>
+                    <h3>No Real-time Insights</h3>
+                    <p>Decision-makers lack actionable data. Reports take days or weeks to compile.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">
+                        <iconify-icon icon="solar:sleeping-circle-linear" width="28"></iconify-icon>
+                    </div>
+                    <h3>Low Student Engagement</h3>
+                    <p>Students feel disconnected. No modern app experience they're used to.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 4. SOLUTION SECTION -->
+    <!-- ======================== -->
+    <section class="solution-section" aria-labelledby="solution-title">
+        <div class="solution-container">
+            <div class="solution-content">
+                <span class="section-label success">
+                    <iconify-icon icon="solar:check-circle-linear" aria-hidden="true"></iconify-icon>
+                    The Solution
+                </span>
+                <h2 id="solution-title" class="section-title">One Platform. <span class="gradient">Every Campus Need.</span></h2>
+                <p class="section-subtitle">CampusSparkLabs replaces multiple disconnected tools with a single intelligent platform that scales with your institution.</p>
+                <div class="solution-features">
+                    <div class="solution-feature">
+                        <iconify-icon icon="solar:check-circle-bold" class="text-emerald" aria-hidden="true"></iconify-icon>
+                        <span>Unified data across departments</span>
+                    </div>
+                    <div class="solution-feature">
+                        <iconify-icon icon="solar:check-circle-bold" class="text-emerald" aria-hidden="true"></iconify-icon>
+                        <span>AI-powered analytics & insights</span>
+                    </div>
+                    <div class="solution-feature">
+                        <iconify-icon icon="solar:check-circle-bold" class="text-emerald" aria-hidden="true"></iconify-icon>
+                        <span>Mobile-first student experience</span>
+                    </div>
+                    <div class="solution-feature">
+                        <iconify-icon icon="solar:check-circle-bold" class="text-emerald" aria-hidden="true"></iconify-icon>
+                        <span>Enterprise-grade security</span>
+                    </div>
+                </div>
+            </div>
+            <div class="solution-visual" aria-hidden="true">
+                <div class="solution-graphic">
+                    <div class="solution-center">
+                        <div class="solution-logo">
+                            <img src="assets/images/logo.png" alt="" class="solution-logo-img">
+                        </div>
+                    </div>
+                    <div class="solution-orbit">
+                        <div class="orbit-item" style="--delay: 0s"><iconify-icon icon="solar:smartphone-2-bold"></iconify-icon></div>
+                        <div class="orbit-item" style="--delay: 1s"><iconify-icon icon="solar:monitor-bold"></iconify-icon></div>
+                        <div class="orbit-item" style="--delay: 2s"><iconify-icon icon="solar:chart-2-bold"></iconify-icon></div>
+                        <div class="orbit-item" style="--delay: 3s"><iconify-icon icon="solar:bell-bold"></iconify-icon></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 5. FEATURES SECTION -->
+    <!-- ======================== -->
+    <section id="features" class="features-section" aria-labelledby="features-title">
+        <div class="features-container">
+            <header class="section-header center">
+                <span class="section-label">
+                    <iconify-icon icon="solar:widget-4-linear" aria-hidden="true"></iconify-icon>
+                    Features
+                </span>
+                <h2 id="features-title" class="section-title">Everything You Need to <span class="gradient">Run Your Campus</span></h2>
+                <p class="section-subtitle">A comprehensive suite of tools designed specifically for educational institutions.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature-card glass-card">
+                    <div class="feature-icon indigo">
+                        <iconify-icon icon="solar:smartphone-2-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>Student App</h3>
+                    <p>Beautiful mobile app for students to check attendance, schedules, results, and stay connected with campus life.</p>
+                    <ul class="feature-list">
+                        <li>iOS & Android</li>
+                        <li>Push Notifications</li>
+                        <li>Offline Mode</li>
+                    </ul>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="feature-icon purple">
+                        <iconify-icon icon="solar:monitor-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>Faculty Portal</h3>
+                    <p>Intuitive web portal for teachers to mark attendance, upload materials, and track student performance.</p>
+                    <ul class="feature-list">
+                        <li>One-click Attendance</li>
+                        <li>Grade Management</li>
+                        <li>Course Materials</li>
+                    </ul>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="feature-icon emerald">
+                        <iconify-icon icon="solar:settings-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>Admin Dashboard</h3>
+                    <p>Powerful admin console with complete oversight of operations, finances, and institutional data.</p>
+                    <ul class="feature-list">
+                        <li>Real-time Analytics</li>
+                        <li>Role-based Access</li>
+                        <li>Custom Reports</li>
+                    </ul>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="feature-icon orange">
+                        <iconify-icon icon="solar:case-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>Placement Automation</h3>
+                    <p>End-to-end placement management from company registration to offer letter generation.</p>
+                    <ul class="feature-list">
+                        <li>Company Portal</li>
+                        <li>Resume Builder</li>
+                        <li>Interview Scheduling</li>
+                    </ul>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="feature-icon pink">
+                        <iconify-icon icon="solar:graph-up-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>AI Analytics</h3>
+                    <p>Predictive insights to identify at-risk students, optimize resources, and improve outcomes.</p>
+                    <ul class="feature-list">
+                        <li>Predictive Alerts</li>
+                        <li>Performance Trends</li>
+                        <li>Automated Reports</li>
+                    </ul>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="feature-icon blue">
+                        <iconify-icon icon="solar:bell-bold-duotone" width="28"></iconify-icon>
+                    </div>
+                    <h3>Notification System</h3>
+                    <p>Multi-channel communication via SMS, Email, Push, and WhatsApp to keep everyone informed.</p>
+                    <ul class="feature-list">
+                        <li>Automated Alerts</li>
+                        <li>Scheduled Messages</li>
+                        <li>Parent Notifications</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 6. HOW IT WORKS -->
+    <!-- ======================== -->
+    <section id="how-it-works" class="how-section" aria-labelledby="how-title">
+        <div class="how-container">
+            <header class="section-header center">
+                <span class="section-label">
+                    <iconify-icon icon="solar:routing-2-linear" aria-hidden="true"></iconify-icon>
+                    How It Works
+                </span>
+                <h2 id="how-title" class="section-title">Go Live in <span class="gradient">4 Simple Steps</span></h2>
+                <p class="section-subtitle">We handle the heavy lifting so you can focus on education.</p>
+            </header>
+
+            <div class="how-steps">
+                <div class="how-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>College Signs Up</h3>
+                        <p>Quick demo call and paperwork. We understand your specific needs and challenges.</p>
+                    </div>
+                    <div class="step-icon glass-card">
+                        <iconify-icon icon="solar:pen-new-square-bold-duotone" width="32"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="step-connector" aria-hidden="true"></div>
+
+                <div class="how-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Setup & Configuration</h3>
+                        <p>Our team configures the platform with your data, branding, and specific workflows.</p>
+                    </div>
+                    <div class="step-icon glass-card">
+                        <iconify-icon icon="solar:settings-bold-duotone" width="32"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="step-connector" aria-hidden="true"></div>
+
+                <div class="how-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Staff & Student Onboarding</h3>
+                        <p>Training sessions for faculty and bulk student enrollment via mobile app.</p>
+                    </div>
+                    <div class="step-icon glass-card">
+                        <iconify-icon icon="solar:users-group-rounded-bold-duotone" width="32"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="step-connector" aria-hidden="true"></div>
+
+                <div class="how-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Campus Goes Digital</h3>
+                        <p>Go live with full support. Your campus is now running on CampusSparkLabs!</p>
+                    </div>
+                    <div class="step-icon glass-card">
+                        <iconify-icon icon="solar:rocket-2-bold-duotone" width="32"></iconify-icon>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 7. USE CASES -->
+    <!-- ======================== -->
+    <section class="usecases-section" aria-labelledby="usecases-title">
+        <div class="usecases-container">
+            <header class="section-header center">
+                <span class="section-label">
+                    <iconify-icon icon="solar:buildings-2-linear" aria-hidden="true"></iconify-icon>
+                    Use Cases
+                </span>
+                <h2 id="usecases-title" class="section-title">Built for <span class="gradient">Every Institution</span></h2>
+                <p class="section-subtitle">From small colleges to large universities, we scale with you.</p>
+            </header>
+
+            <div class="usecases-grid">
+                <article class="usecase-card glass-card">
+                    <div class="usecase-icon">
+                        <iconify-icon icon="solar:cpu-bolt-bold-duotone" width="40"></iconify-icon>
+                    </div>
+                    <h3>Engineering Colleges</h3>
+                    <p>Lab scheduling, project tracking, and placement automation for tech-focused institutions.</p>
+                </article>
+
+                <article class="usecase-card glass-card">
+                    <div class="usecase-icon">
+                        <iconify-icon icon="solar:buildings-3-bold-duotone" width="40"></iconify-icon>
+                    </div>
+                    <h3>Universities</h3>
+                    <p>Multi-campus support, department hierarchy, and centralized reporting for large institutions.</p>
+                </article>
+
+                <article class="usecase-card glass-card">
+                    <div class="usecase-icon">
+                        <iconify-icon icon="solar:calculator-bold-duotone" width="40"></iconify-icon>
+                    </div>
+                    <h3>Polytechnics</h3>
+                    <p>Workshop tracking, skill assessments, and industry connect features for diploma programs.</p>
+                </article>
+
+                <article class="usecase-card glass-card">
+                    <div class="usecase-icon">
+                        <iconify-icon icon="solar:star-shine-bold-duotone" width="40"></iconify-icon>
+                    </div>
+                    <h3>Private Institutions</h3>
+                    <p>Fee management, parent portals, and brand customization for private colleges.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 8. PRICING SECTION -->
+    <!-- ======================== -->
+    <section id="pricing" class="pricing-section" aria-labelledby="pricing-title">
+        <div class="pricing-container">
+            <header class="section-header center">
+                <span class="section-label">
+                    <iconify-icon icon="solar:tag-price-linear" aria-hidden="true"></iconify-icon>
+                    Pricing
+                </span>
+                <h2 id="pricing-title" class="section-title">Simple, <span class="gradient">Transparent Pricing</span></h2>
+                <p class="section-subtitle">Pay per student. No hidden fees. Scale as you grow.</p>
+            </header>
+
+            <div class="pricing-grid">
+                <article class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>For small colleges getting started</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">₹</span>
+                        <span class="price-amount">199</span>
+                        <span class="price-period">/student/year</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Up to 1,000 students</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Attendance Management</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Student & Faculty Apps</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Basic Analytics</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Email Support</li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn">Get Started</a>
+                </article>
+
+                <article class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Growth</h3>
+                        <p>For growing institutions</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">₹</span>
+                        <span class="price-amount">399</span>
+                        <span class="price-period">/student/year</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Up to 5,000 students</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Everything in Starter</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Placement Module</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> AI Analytics</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> WhatsApp Notifications</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn filled">Choose Growth</a>
+                </article>
+
+                <article class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For large universities</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount custom">Custom</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Unlimited students</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Everything in Growth</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Multi-campus Support</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Custom Integrations</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> On-premise Option</li>
+                        <li><iconify-icon icon="solar:check-circle-bold" aria-hidden="true"></iconify-icon> Dedicated Account Manager</li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn">Contact Sales</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 9. TESTIMONIALS -->
+    <!-- ======================== -->
+    <section class="testimonials-section" aria-labelledby="testimonials-title">
+        <div class="testimonials-container">
+            <header class="section-header center">
+                <span class="section-label">
+                    <iconify-icon icon="solar:chat-round-like-linear" aria-hidden="true"></iconify-icon>
+                    Testimonials
+                </span>
+                <h2 id="testimonials-title" class="section-title">Loved by <span class="gradient">Educators & Students</span></h2>
+            </header>
+
+            <div class="testimonials-grid">
+                <blockquote class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <iconify-icon icon="solar:quote-up-square-bold" class="quote-icon" aria-hidden="true"></iconify-icon>
+                        <p>"CampusSparkLabs transformed how we manage our institution. Attendance tracking that used to take hours now happens in seconds. Our faculty love it."</p>
+                    </div>
+                    <footer class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Dr. Ramesh Sharma" loading="lazy">
+                        <div>
+                            <cite>Dr. Ramesh Sharma</cite>
+                            <span>Principal, ABC Engineering College</span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <iconify-icon icon="solar:quote-up-square-bold" class="quote-icon" aria-hidden="true"></iconify-icon>
+                        <p>"The student app is amazing! I can check my attendance, download notes, and get placement updates all in one place. Finally, a modern college experience."</p>
+                    </div>
+                    <footer class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" alt="Priya Patel" loading="lazy">
+                        <div>
+                            <cite>Priya Patel</cite>
+                            <span>Student, B.Tech CSE</span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card glass-card">
+                    <div class="testimonial-content">
+                        <iconify-icon icon="solar:quote-up-square-bold" class="quote-icon" aria-hidden="true"></iconify-icon>
+                        <p>"Placement season used to be chaos. With CampusSparkLabs, companies register themselves, students apply online, and we just coordinate. It's seamless."</p>
+                    </div>
+                    <footer class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Prof. Vikram Mehta" loading="lazy">
+                        <div>
+                            <cite>Prof. Vikram Mehta</cite>
+                            <span>Placement Officer, XYZ University</span>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 10. FINAL CTA -->
+    <!-- ======================== -->
+    <section class="cta-section" aria-labelledby="cta-title">
+        <div class="cta-container">
+            <div class="cta-card">
+                <div class="cta-glow" aria-hidden="true"></div>
+                <div class="cta-content">
+                    <h2 id="cta-title">Ready to Digitize Your Campus?</h2>
+                    <p>Join 50+ institutions already using CampusSparkLabs to power their smart campus.</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn-primary large">
+                            <span class="btn-primary-inner">
+                                <iconify-icon icon="solar:play-circle-linear" width="22" aria-hidden="true"></iconify-icon>
+                                Request Demo
+                            </span>
+                        </a>
+                        <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20CampusSparkLabs%20for%20my%20institution." 
+                           class="btn-secondary large" target="_blank" rel="noopener noreferrer">
+                            <iconify-icon icon="logos:whatsapp-icon" width="22" aria-hidden="true"></iconify-icon>
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 11. CONTACT SECTION -->
+    <!-- ======================== -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <div class="contact-container">
+            <div class="contact-wrapper glass-card">
+                <div class="contact-inner">
+                    <div class="contact-glow" aria-hidden="true"></div>
+                    <div class="contact-grid">
+                        <div class="contact-info-side">
+                            <h2 id="contact-title" class="contact-title">Let's Transform Your Campus</h2>
+                            <p class="contact-subtitle">Schedule a personalized demo and see how CampusSparkLabs can help your institution.</p>
+                            <div class="contact-info">
+                                <a href="tel:+919876543210" class="contact-info-item">
+                                    <iconify-icon icon="solar:phone-calling-bold-duotone" aria-hidden="true"></iconify-icon>
+                                    +91 98765 43210
+                                </a>
+                                <a href="mailto:hello@campusspark.in" class="contact-info-item">
+                                    <iconify-icon icon="solar:letter-bold-duotone" aria-hidden="true"></iconify-icon>
+                                    hello@campusspark.in
+                                </a>
+                                <a href="https://wa.me/919876543210" class="contact-info-item" target="_blank" rel="noopener noreferrer">
+                                    <iconify-icon icon="logos:whatsapp-icon" aria-hidden="true"></iconify-icon>
+                                    WhatsApp Chat
+                                </a>
+                            </div>
+                            <div class="contact-office">
+                                <iconify-icon icon="solar:map-point-bold-duotone" aria-hidden="true"></iconify-icon>
+                                <div>
+                                    <strong>Head Office</strong>
+                                    <p>Hyderabad, Telangana, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="sr-only">Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name">
+                                    <span class="form-error" aria-live="polite"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="sr-only">Phone</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="Phone Number" required autocomplete="tel" pattern="[0-9]{10}">
+                                    <span class="form-error" aria-live="polite"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="sr-only">Email</label>
+                                <input type="email" id="email" name="email" placeholder="Work Email" required autocomplete="email">
+                                <span class="form-error" aria-live="polite"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="institution" class="sr-only">Institution Name</label>
+                                <input type="text" id="institution" name="institution" placeholder="Institution Name" required>
+                                <span class="form-error" aria-live="polite"></span>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="students" class="sr-only">Number of Students</label>
+                                    <select id="students" name="students" required>
+                                        <option value="">Number of Students</option>
+                                        <option value="<500">Less than 500</option>
+                                        <option value="500-1000">500 - 1,000</option>
+                                        <option value="1000-3000">1,000 - 3,000</option>
+                                        <option value="3000-5000">3,000 - 5,000</option>
+                                        <option value="5000+">5,000+</option>
+                                    </select>
+                                    <span class="form-error" aria-live="polite"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="role" class="sr-only">Your Role</label>
+                                    <select id="role" name="role" required>
+                                        <option value="">Your Role</option>
+                                        <option value="principal">Principal / Director</option>
+                                        <option value="admin">Administrator</option>
+                                        <option value="faculty">Faculty</option>
+                                        <option value="it">IT Head</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <span class="form-error" aria-live="polite"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="sr-only">Message</label>
+                                <textarea id="message" name="message" placeholder="Tell us about your requirements..." rows="4"></textarea>
+                                <span class="form-error" aria-live="polite"></span>
+                            </div>
+                            <button type="submit" class="contact-submit">
+                                <span>Request Demo</span>
+                                <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
+                            </button>
+                            <p class="form-note">We typically respond within 2 hours during business hours.</p>
+                            <div class="form-status" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- 12. FOOTER -->
+    <!-- ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/images/logo.png" alt="CampusSparkLabs" class="footer-logo-img">
+                    </a>
+                    <p>Powering Smart Campuses with AI. Built with ❤️ in Hyderabad, India.</p>
+                    <div class="footer-socials">
+                        <a href="https://twitter.com/campusspark" aria-label="Twitter" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:twitter" width="20"></iconify-icon></a>
+                        <a href="https://linkedin.com/company/campussparklabs" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:linkedin" width="20"></iconify-icon></a>
+                        <a href="https://instagram.com/campussparklabs" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:instagram" width="20"></iconify-icon></a>
+                        <a href="https://youtube.com/@campussparklabs" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><iconify-icon icon="mdi:youtube" width="20"></iconify-icon></a>
+                    </div>
+                </div>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <div class="footer-nav-group">
+                        <h3>Product</h3>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#how-it-works">How It Works</a>
+                        <a href="#">Integrations</a>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h3>Company</h3>
+                        <a href="about.html">About Us</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Blog</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h3>Resources</h3>
+                        <a href="#">Documentation</a>
+                        <a href="#">Help Center</a>
+                        <a href="#">API Reference</a>
+                        <a href="#">Status</a>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h3>Legal</h3>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="#">Security</a>
+                        <a href="#">GDPR</a>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> CampusSparkLabs Pvt. Ltd. All rights reserved.</p>
+                <p class="footer-tagline">Made with ❤️ for Indian Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20CampusSparkLabs%20for%20my%20institution." 
+       class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <iconify-icon icon="logos:whatsapp-icon" width="28"></iconify-icon>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
